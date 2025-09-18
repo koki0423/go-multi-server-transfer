@@ -1,0 +1,17 @@
+servers:
+  - host: "192.168.0.81"
+    port: 22
+    user: "user"
+    password: "user"
+  - host: "192.168.0.83"
+    port: 22
+    user: "user"
+    password: "user"
+  - host: "192.168.0.103"
+    port: 22
+    user: "user"
+    password: "user"
+  - host: "192.168.0.31"
+    port: 22
+    user: "user"
+    password: "user"
